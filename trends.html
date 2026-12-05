@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product Trend Intelligence | NEO</title><link rel="icon" href="assets/neo-mark.svg">
+<link rel="stylesheet" href="assets/neo.css"><script defer src="assets/neo.js"></script><script defer src="assets/auth.js"></script><script defer src="assets/scope.js"></script><script defer src="assets/trends2.js"></script><script defer src="assets/timeline.js"></script></head>
+<body class="theme-aurora workspace-page">
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark"><span>N</span></span><span class="brand-text">NEO</span></a><nav class="main-nav"><a href="workspace.html">Command Center</a><a class="active" href="trends.html">Trends</a><a href="agent.html">NEO Agent</a><a href="audit-trail.html">Audit Trail</a></nav><div class="header-actions"><a class="header-link" href="qms.html">QMS</a><button class="btn btn-ghost" id="logoutBtn">Log out</button></div></header>
+<main class="module-page">
+<div class="container module-top"><a class="back-link" href="workspace.html">← Command Center</a><div class="eyebrow gradient">PRODUCT-WISE TREND INTELLIGENCE</div><h1>Figures that explain the quality pattern.</h1><p>Compare incidents, deviations and signals product-wise. See majority/minority event classes and drill into the underlying records.</p></div>
+<section class="container">
+<div class="trend-controls">
+<label class="filter-label">Department<select id="trendDept"><option>All authorized</option><option>QA</option><option>QC</option><option>Manufacturing</option><option>Production</option><option>Supply Chain</option><option>R&amp;D</option><option>Clinical Trial</option><option>Complaint Handling</option><option>Opex</option></select></label>
+<label class="filter-label">Product<select id="trendProduct"><option>All products</option></select></label>
+<label class="filter-label">Event type<select id="trendType"><option>All events</option><option>Incident</option><option>Deviation</option><option> </option><option>OOS</option><option>OOT</option></select></label>
+<button class="btn btn-primary" id="trendAsk">Ask NEO to explain trend</button>
+</div>
+<div class="trend-kpis">
+<div class="trend-big"><small>TOTAL EVENTS</small><strong id="totalEvents">0</strong><span>Authorized dataset</span></div>
+<div class="trend-big"><small>MAJORITY EVENT</small><strong id="majorityType">—</strong><span id="majorityValue">0 events</span></div>
+<div class="trend-big"><small>MINORITY EVENT</small><strong id="minorityType">—</strong><span id="minorityValue">0 events</span></div>
+<div class="trend-big"><small>TOP PRODUCT</small><strong id="topProduct">—</strong><span id="topProductValue">0 signals</span></div>
+</div>
+</section>
+<section class="container section">
+<div class="product-chart-card workspace-card"><div class="card-head"><div><div class="eyebrow">FIGURE 01</div><h2>Product-wise event count</h2></div><span class="tag">LIVE DEMO</span></div><div id="productBars" class="product-bars"></div></div>
+<div class="trend-two-col">
+<div class="workspace-card"><div class="eyebrow">FIGURE 02</div><h2>Event class distribution</h2><div id="typeBars" class="type-bars"></div></div>
+<div class="workspace-card"><div class="eyebrow">FIGURE 03</div><h2>Major / minor distribution</h2><div class="severity-donut"><div id="severityDonut" class="donut"></div><div id="severityLegend"></div></div></div>
+</div>
+<div class="workspace-card"><div class="card-head"><div><div class="eyebrow">NEO INTERPRETATION</div><h2 id="trendExplanation">Select filters and ask NEO.</h2></div></div><p id="trendExplanationText" class="trend-explanation-text">NEO will summarize the selected product trend and point to the records behind the observation. Any action remains subject to human approval.</p></div>
+</section>
+</main>
+<footer class="footer"><div class="container footer-bottom"><span>© 2026 NEO Private Limited</span><span>Product trend intelligence</span></div></footer>
+
+<div class="appearance-panel" id="appearancePanel" hidden>
+  <div class="appearance-head">
+    <div><span class="eyebrow">APPEARANCE</span><h3>Choose your NEO look</h3></div>
+    <button type="button" class="appearance-close" id="appearanceClose">×</button>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">MODE</span>
+    <div class="appearance-options">
+      <button type="button" class="appearance-choice" data-mode="dark"><span class="choice-icon">◐</span><b>Dark</b><small>Deep workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="light"><span class="choice-icon">☀</span><b>Light</b><small>Bright workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="system"><span class="choice-icon">◑</span><b>System</b><small>Use device setting</small></button>
+    </div>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">ACCENT COLOUR</span>
+    <div class="colour-swatches">
+      <button type="button" class="colour-swatch" data-accent="aurora" title="Aurora"><i></i><b>Aurora</b></button>
+      <button type="button" class="colour-swatch" data-accent="ocean" title="Ocean"><i></i><b>Ocean</b></button>
+      <button type="button" class="colour-swatch" data-accent="violet" title="Violet"><i></i><b>Violet</b></button>
+      <button type="button" class="colour-swatch" data-accent="sunset" title="Sunset"><i></i><b>Sunset</b></button>
+      <button type="button" class="colour-swatch" data-accent="mint" title="Mint"><i></i><b>Mint</b></button>
+      <button type="button" class="colour-swatch" data-accent="rose" title="Rose"><i></i><b>Rose</b></button>
+    </div>
+  </div>
+  <div class="appearance-preview"><span id="appearanceStatus">Dark · Aurora</span><button type="button" class="btn btn-ghost" id="appearanceReset">Reset</button></div>
+</div>
+<button type="button" class="appearance-trigger" id="appearanceTrigger" aria-label="Appearance settings">◐ <span>Appearance</span></button>
+<script defer src="assets/appearance.js"></script></body></html>

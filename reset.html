@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset Password | NEO</title><link rel="icon" href="assets/neo-mark.svg"><link rel="stylesheet" href="assets/neo.css"><script defer src="assets/auth.js"></script><script defer src="assets/timeline.js"></script></head>
+<body class="theme-aurora auth-page">
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark"><span>N</span></span><span class="brand-text">NEO</span></a><div class="header-actions"><a class="btn btn-ghost" href="login.html">Back to login</a></div></header>
+<main class="auth-wrap">
+<section class="auth-card">
+<div class="eyebrow gradient">SECURE RESET</div>
+<h1>Create a new password.</h1>
+<p class="auth-intro">This demo resets the prototype account locally. A production system would validate a secure one-time token first.</p>
+<form id="resetForm" class="auth-form">
+<label>Reset code<input id="resetCode" inputmode="numeric" maxlength="6" required placeholder="Code from NEO Mail Center"></label><label>New password<input id="resetPassword" type="password" minlength="6" required placeholder="New password"></label>
+<label>Confirm password<input id="resetConfirm" type="password" minlength="6" required placeholder="Confirm password"></label>
+<button class="btn btn-primary auth-submit" type="submit">Reset password</button>
+<div id="resetMessage" class="small-message"></div>
+</form>
+</section>
+</main>
+<footer class="footer"><div class="container footer-bottom"><span>© 2026 NEO</span><span>Authentication prototype</span></div></footer>
+
+<div class="appearance-panel" id="appearancePanel" hidden>
+  <div class="appearance-head">
+    <div><span class="eyebrow">APPEARANCE</span><h3>Choose your NEO look</h3></div>
+    <button type="button" class="appearance-close" id="appearanceClose">×</button>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">MODE</span>
+    <div class="appearance-options">
+      <button type="button" class="appearance-choice" data-mode="dark"><span class="choice-icon">◐</span><b>Dark</b><small>Deep workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="light"><span class="choice-icon">☀</span><b>Light</b><small>Bright workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="system"><span class="choice-icon">◑</span><b>System</b><small>Use device setting</small></button>
+    </div>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">ACCENT COLOUR</span>
+    <div class="colour-swatches">
+      <button type="button" class="colour-swatch" data-accent="aurora" title="Aurora"><i></i><b>Aurora</b></button>
+      <button type="button" class="colour-swatch" data-accent="ocean" title="Ocean"><i></i><b>Ocean</b></button>
+      <button type="button" class="colour-swatch" data-accent="violet" title="Violet"><i></i><b>Violet</b></button>
+      <button type="button" class="colour-swatch" data-accent="sunset" title="Sunset"><i></i><b>Sunset</b></button>
+      <button type="button" class="colour-swatch" data-accent="mint" title="Mint"><i></i><b>Mint</b></button>
+      <button type="button" class="colour-swatch" data-accent="rose" title="Rose"><i></i><b>Rose</b></button>
+    </div>
+  </div>
+  <div class="appearance-preview"><span id="appearanceStatus">Dark · Aurora</span><button type="button" class="btn btn-ghost" id="appearanceReset">Reset</button></div>
+</div>
+<button type="button" class="appearance-trigger" id="appearanceTrigger" aria-label="Appearance settings">◐ <span>Appearance</span></button>
+<script defer src="assets/appearance.js"></script></body></html>

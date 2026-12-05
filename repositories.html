@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repositories | NEO</title><link rel="icon" href="assets/neo-mark.svg"><link rel="stylesheet" href="assets/neo.css"><script defer src="assets/neo.js"></script><script defer src="assets/auth.js"></script><script defer src="assets/timeline.js"></script></head>
+<body class="theme-aurora workspace-page">
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark"><span>N</span></span><span class="brand-text">NEO</span></a><nav class="main-nav"><a href="workspace.html">Command Center</a><a href="audit-trail.html">Audit Trail</a><a class="active" href="repositories.html">Repositories</a><a href="agent.html">NEO Agent</a><a href="trends.html">Trends</a></nav><div class="header-actions"><a class="header-link" href="workspace.html">All Sections</a><button class="btn btn-ghost" id="logoutBtn">Log out</button></div></header>
+<main class="module-page"><div class="container module-top"><a class="back-link" href="workspace.html">← Back to Command Center</a><div class="eyebrow gradient">ENTERPRISE SYSTEMS &amp; REPOSITORIES</div><h1>Connect the systems NEO works with.</h1><p>These are the repository/system connection points requested for the NEO concept. The buttons below are demo connector controls; real integration needs approved APIs, credentials and customer-specific validation.</p></div>
+<section class="container section"><div class="repo-grid">
+<div class="repo-card"><span class="repo-logo">SAP</span><div><span class="tag">ERP / OPERATIONS</span><h3>SAP</h3><p>Business, material, supply and enterprise operational information.</p><button class="btn btn-primary repo-btn" data-system="SAP">Open connector</button></div></div>
+<div class="repo-card"><span class="repo-logo">LAX</span><div><span class="tag">LIMS</span><h3>LIMS LAX</h3><p>Laboratory information and controlled analytical records.</p><button class="btn btn-primary repo-btn" data-system="LIMS LAX">Open connector</button></div></div>
+<div class="repo-card"><span class="repo-logo">LS</span><div><span class="tag">LABORATORY</span><h3>LabSolutions</h3><p>Instrument and analytical data workflows for laboratory operations.</p><button class="btn btn-primary repo-btn" data-system="LabSolutions">Open connector</button></div></div>
+<div class="repo-card"><span class="repo-logo">T</span><div><span class="tag">QUALITY / DATA</span><h3>TIAMO</h3><p>Repository connection point for controlled operational information.</p><button class="btn btn-primary repo-btn" data-system="TIAMO">Open connector</button></div></div>
+<div class="repo-card"><span class="repo-logo">D</span><div><span class="tag">DOCUMENTS</span><h3>Controlled Document Repository</h3><p>SOPs, revisions, forms, records and evidence packs.</p><button class="btn btn-ghost repo-btn" data-system="Controlled Document Repository">Open connector</button></div></div>
+<div class="repo-card"><span class="repo-logo">+</span><div><span class="tag">EXTENSIBLE</span><h3>Add another system</h3><p>NEO is designed so customer-specific sources can be added without changing the workspace language.</p><button class="btn btn-ghost repo-btn" data-system="New customer system">Configure demo</button></div></div>
+</div><div id="repoMessage" class="small-message"></div></section>
+<section class="section section-soft"><div class="container"><div class="cards"><div class="card"><div class="tag">CONTROL</div><h3>Permission-aware</h3><p>NEO should only retrieve records the current user and agent are authorized to access.</p></div><div class="card"><div class="tag">EVIDENCE</div><h3>Source-linked</h3><p>Connected system information remains linked to the original record whenever possible.</p></div><div class="card"><div class="tag">VALIDATION</div><h3>Customer specific</h3><p>Production connectors require security review, interface controls and appropriate validation.</p></div></div></div></section>
+</main><footer class="footer"><div class="container footer-bottom"><span>© 2026 NEO Private Limited</span><span>Repositories</span></div></footer>
+<script>document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll(".repo-btn").forEach(b=>b.addEventListener("click",()=>{document.getElementById("repoMessage").textContent=`Demo connector selected: ${b.dataset.system}. Production integration requires the customer's approved connector and credentials.`})));</script>
+
+<div class="appearance-panel" id="appearancePanel" hidden>
+  <div class="appearance-head">
+    <div><span class="eyebrow">APPEARANCE</span><h3>Choose your NEO look</h3></div>
+    <button type="button" class="appearance-close" id="appearanceClose">×</button>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">MODE</span>
+    <div class="appearance-options">
+      <button type="button" class="appearance-choice" data-mode="dark"><span class="choice-icon">◐</span><b>Dark</b><small>Deep workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="light"><span class="choice-icon">☀</span><b>Light</b><small>Bright workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="system"><span class="choice-icon">◑</span><b>System</b><small>Use device setting</small></button>
+    </div>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">ACCENT COLOUR</span>
+    <div class="colour-swatches">
+      <button type="button" class="colour-swatch" data-accent="aurora" title="Aurora"><i></i><b>Aurora</b></button>
+      <button type="button" class="colour-swatch" data-accent="ocean" title="Ocean"><i></i><b>Ocean</b></button>
+      <button type="button" class="colour-swatch" data-accent="violet" title="Violet"><i></i><b>Violet</b></button>
+      <button type="button" class="colour-swatch" data-accent="sunset" title="Sunset"><i></i><b>Sunset</b></button>
+      <button type="button" class="colour-swatch" data-accent="mint" title="Mint"><i></i><b>Mint</b></button>
+      <button type="button" class="colour-swatch" data-accent="rose" title="Rose"><i></i><b>Rose</b></button>
+    </div>
+  </div>
+  <div class="appearance-preview"><span id="appearanceStatus">Dark · Aurora</span><button type="button" class="btn btn-ghost" id="appearanceReset">Reset</button></div>
+</div>
+<button type="button" class="appearance-trigger" id="appearanceTrigger" aria-label="Appearance settings">◐ <span>Appearance</span></button>
+<script defer src="assets/appearance.js"></script></body></html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEO Agent | Intelligent Workspace</title>
+<link rel="icon" href="assets/neo-mark.svg"><link rel="stylesheet" href="assets/neo.css">
+<script defer src="assets/neo.js"></script><script defer src="assets/auth.js"></script><script defer src="assets/scope.js"></script><script defer src="assets/agent.js"></script>
+<script defer src="assets/data-scope.js"></script><script defer src="assets/timeline.js"></script></head>
+<body class="theme-aurora agent-page">
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark"><span>N</span></span><span class="brand-text">NEO</span></a>
+<nav class="main-nav"><a href="workspace.html">Command Center</a><a href="audit-trail.html">Audit Trail</a><a class="active" href="agent.html">NEO Agent</a><a href="qms.html">QMS</a><a href="audit.html">Audit</a><a href="approvals.html">Approvals</a></nav>
+<div class="header-actions"><button class="color-switcher" type="button" data-theme-switch><span class="color-dot"></span>AI Color</button><button class="btn btn-ghost" id="agentLogout">Log out</button></div><button class="mobile-toggle">Menu</button>
+</header>
+
+<main class="agent-shell">
+<aside class="agent-sidebar">
+<div class="agent-mode"><span class="live-dot"></span><div><b>NEO Agent</b><small id="agentScope">Authenticated scope</small></div></div>
+<button class="new-thread" id="newThread">＋ New inquiry</button>
+<div class="agent-section-label">QUICK WORKFLOWS</div>
+<button class="prompt-chip" data-prompt="What were the major and recurring deviations in our facility?">Major / recurring deviations</button>
+<button class="prompt-chip" data-prompt="Prepare the evidence for the auditor asking about the sampling procedure.">Prepare audit evidence</button>
+<button class="prompt-chip" data-prompt="Show the current SOP reference for the sampling procedure.">Find current SOP</button>
+<button class="prompt-chip" data-prompt="Compare repeated deviations and their CAPA history.">Compare repeated deviations</button>
+<button class="prompt-chip" data-prompt="Prepare a change-control framework for a process gap found during an audit.">Prepare change control</button>
+<div class="agent-section-label">GUARDRAILS</div>
+<div class="guardrail"><span>✓</span> Source-linked outputs</div>
+<div class="guardrail"><span>✓</span> Human approval gate</div>
+<div class="guardrail"><span>✓</span> No autonomous communication</div>
+</aside>
+
+<section class="agent-main">
+<div class="agent-intro" id="agentIntro">
+<div class="agent-orb"><span>N</span></div>
+<div class="eyebrow gradient">NEO INTELLIGENCE CORE</div>
+<h1>What should NEO work on?</h1>
+<p>Ask about authorized records, audits, SOPs, CAPA, deviations, evidence or operational improvement. NEO will show its evidence path instead of acting like a generic text generator.</p>
+<div class="starter-grid">
+<button data-prompt="What were the major and recurring deviations in our facility?"><b>Deviation intelligence</b><span>Find major and recurring events</span></button>
+<button data-prompt="Prepare the evidence for the auditor asking about the sampling procedure."><b>Audit preparation</b><span>Build a verified evidence pack</span></button>
+<button data-prompt="Show the current SOP reference for the sampling procedure."><b>SOP intelligence</b><span>Find exact controlled references</span></button>
+<button data-prompt="Compare repeated deviations and their CAPA history."><b>CAPA & history</b><span>Connect prior related records</span></button>
+</div>
+</div>
+
+<div class="agent-thread" id="agentThread"></div>
+
+<form class="agent-composer" id="agentForm">
+<div class="composer-meta"><span class="composer-status"><span class="live-dot"></span>NEO is ready</span><span>Evidence mode</span></div>
+<div class="composer-input"><textarea id="agentInput" rows="2" placeholder="Ask NEO anything about your authorized workspace..."></textarea><button type="button" id="voiceInput" aria-label="Start voice conversation" title="Speak directly to NEO">🎙 Speak</button><button type="submit" aria-label="Send">➤</button></div><div class="composer-meta"><span id="voiceStatus">Choose a language, tap Speak and talk. Browser speech recognition support varies by browser.</span><label for="voiceLanguage">Language</label><select id="voiceLanguage"><option value="en-IN">English (India)</option><option value="hi-IN">हिन्दी</option><option value="mr-IN">मराठी</option><option value="en-US">English (US)</option><option value="fr-FR">Français</option><option value="de-DE">Deutsch</option><option value="es-ES">Español</option><option value="ar-SA">العربية</option><option value="ja-JP">日本語</option></select><label><input type="checkbox" id="speakReplies" checked> Speak NEO replies</label></div>
+<div class="composer-note">NEO can prepare and explain. Authorized humans approve, sign and release.</div>
+</form>
+</section>
+
+</main>
+
+<div class="appearance-panel" id="appearancePanel" hidden>
+  <div class="appearance-head">
+    <div><span class="eyebrow">APPEARANCE</span><h3>Choose your NEO look</h3></div>
+    <button type="button" class="appearance-close" id="appearanceClose">×</button>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">MODE</span>
+    <div class="appearance-options">
+      <button type="button" class="appearance-choice" data-mode="dark"><span class="choice-icon">◐</span><b>Dark</b><small>Deep workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="light"><span class="choice-icon">☀</span><b>Light</b><small>Bright workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="system"><span class="choice-icon">◑</span><b>System</b><small>Use device setting</small></button>
+    </div>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">ACCENT COLOUR</span>
+    <div class="colour-swatches">
+      <button type="button" class="colour-swatch" data-accent="aurora" title="Aurora"><i></i><b>Aurora</b></button>
+      <button type="button" class="colour-swatch" data-accent="ocean" title="Ocean"><i></i><b>Ocean</b></button>
+      <button type="button" class="colour-swatch" data-accent="violet" title="Violet"><i></i><b>Violet</b></button>
+      <button type="button" class="colour-swatch" data-accent="sunset" title="Sunset"><i></i><b>Sunset</b></button>
+      <button type="button" class="colour-swatch" data-accent="mint" title="Mint"><i></i><b>Mint</b></button>
+      <button type="button" class="colour-swatch" data-accent="rose" title="Rose"><i></i><b>Rose</b></button>
+    </div>
+  </div>
+  <div class="appearance-preview"><span id="appearanceStatus">Dark · Aurora</span><button type="button" class="btn btn-ghost" id="appearanceReset">Reset</button></div>
+</div>
+<button type="button" class="appearance-trigger" id="appearanceTrigger" aria-label="Appearance settings">◐ <span>Appearance</span></button>
+<script defer src="assets/voice-ui.js"></script><script defer src="assets/appearance.js"></script></body></html>

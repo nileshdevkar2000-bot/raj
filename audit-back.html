@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audit Evidence Room | NEO</title><link rel="icon" href="assets/neo-mark.svg"><link rel="stylesheet" href="assets/neo.css"><script defer src="assets/auth.js"></script><script defer src="assets/timeline.js"></script></head>
+<body class="theme-aurora workspace-page">
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark"><span>N</span></span><span class="brand-text">NEO</span></a>
+<nav class="main-nav"><a href="workspace.html">Command Center</a><a class="active" href="audit-back.html">Audit Evidence</a><a href="audit-access.html">Audit Access</a></nav>
+<div class="header-actions"><span class="tag">BACK ROOM ONLY</span><button class="btn btn-ghost" id="logoutBtn">Log out</button></div>
+</header>
+<main class="audit-room-page">
+<section class="container room-header"><div><div class="eyebrow gradient">AUTHORIZED BACK-ROOM VIEW</div><h1>Evidence Preparation Console</h1><p>Evidence-side tools only. This role retrieves and verifies sources but cannot operate the auditor-facing presentation controls.</p></div><div class="role-badge back">BACK ROOM ONLY</div></section>
+<section class="container room-grid">
+<div class="workspace-card room-main">
+<div class="card-head"><div><div class="eyebrow">AUDITOR REQUEST QUEUE</div><h2>Prepare verified evidence</h2></div><span class="status pending">SME REVIEW</span></div>
+<div class="auditor-request"><span class="request-no">AUD-104</span><div><b>Sampling procedure</b><small>SOP-QC-019 · current revision · training evidence</small></div><button class="btn btn-primary">Prepare pack</button></div>
+<div class="auditor-request"><span class="request-no">AUD-105</span><div><b>Cleaning procedure</b><small>SOP-MFG-042 · related deviations · CAPA</small></div><button class="btn btn-primary">Prepare pack</button></div>
+<div class="auditor-request"><span class="request-no">AUD-106</span><div><b>Change-control rationale</b><small>CAPA-184 · impact assessment · approval history</small></div><button class="btn btn-primary">Prepare pack</button></div>
+</div>
+<aside class="workspace-card room-side">
+<div class="eyebrow">EVIDENCE TOOLS</div>
+<button class="room-action">Search SOP repository</button>
+<button class="room-action">Search deviations</button>
+<button class="room-action">Search CAPA / change control</button>
+<button class="room-action">Send prepared pack to human review</button>
+<div class="room-warning">This role cannot release or present directly to the auditor.</div>
+</aside>
+</section>
+<section class="container section section-soft"><div class="cards"><div class="card"><div class="tag">SOURCE</div><h3>Current controlled document</h3><p>Identify the current approved revision and exact section.</p></div><div class="card"><div class="tag">HISTORY</div><h3>Related records</h3><p>Find previous deviations, CAPA and change-control links.</p></div><div class="card"><div class="tag">APPROVAL</div><h3>Human verification</h3><p>Route the evidence package to an authorized reviewer before presentation.</p></div></div></section>
+</main>
+<footer class="footer"><div class="container footer-bottom"><span>© 2026 NEO Private Limited</span><span>Back Room Only</span></div></footer>
+
+<div class="appearance-panel" id="appearancePanel" hidden>
+  <div class="appearance-head">
+    <div><span class="eyebrow">APPEARANCE</span><h3>Choose your NEO look</h3></div>
+    <button type="button" class="appearance-close" id="appearanceClose">×</button>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">MODE</span>
+    <div class="appearance-options">
+      <button type="button" class="appearance-choice" data-mode="dark"><span class="choice-icon">◐</span><b>Dark</b><small>Deep workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="light"><span class="choice-icon">☀</span><b>Light</b><small>Bright workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="system"><span class="choice-icon">◑</span><b>System</b><small>Use device setting</small></button>
+    </div>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">ACCENT COLOUR</span>
+    <div class="colour-swatches">
+      <button type="button" class="colour-swatch" data-accent="aurora" title="Aurora"><i></i><b>Aurora</b></button>
+      <button type="button" class="colour-swatch" data-accent="ocean" title="Ocean"><i></i><b>Ocean</b></button>
+      <button type="button" class="colour-swatch" data-accent="violet" title="Violet"><i></i><b>Violet</b></button>
+      <button type="button" class="colour-swatch" data-accent="sunset" title="Sunset"><i></i><b>Sunset</b></button>
+      <button type="button" class="colour-swatch" data-accent="mint" title="Mint"><i></i><b>Mint</b></button>
+      <button type="button" class="colour-swatch" data-accent="rose" title="Rose"><i></i><b>Rose</b></button>
+    </div>
+  </div>
+  <div class="appearance-preview"><span id="appearanceStatus">Dark · Aurora</span><button type="button" class="btn btn-ghost" id="appearanceReset">Reset</button></div>
+</div>
+<button type="button" class="appearance-trigger" id="appearanceTrigger" aria-label="Appearance settings">◐ <span>Appearance</span></button>
+<script defer src="assets/appearance.js"></script></body></html>

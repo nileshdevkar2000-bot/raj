@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QMS & Compliance | NEO</title>
+<link rel="icon" href="assets/neo-mark.svg"><link rel="stylesheet" href="assets/neo.css">
+<script defer src="assets/neo.js"></script><script defer src="assets/auth.js"></script><script defer src="assets/scope.js"></script><script defer src="assets/qms.js"></script><script defer src="assets/abnormality.js"></script>
+<script defer src="assets/timeline.js"></script></head>
+<body class="theme-aurora workspace-page">
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark"><span>N</span></span><span class="brand-text">NEO</span></a>
+<nav class="main-nav"><a href="workspace.html">Command Center</a><a class="active" href="qms.html">QMS &amp; Compliance</a><a href="agent.html">NEO Agent</a><a href="audit-trail.html">Audit Trail</a></nav>
+<div class="header-actions"><a class="header-link" href="workspace.html">All Sections</a><button class="btn btn-ghost" id="logoutBtn">Log out</button></div>
+</header>
+
+<main class="module-page">
+<section class="container module-top">
+<a class="back-link" href="workspace.html">← Back to Command Center</a>
+<div class="eyebrow gradient">QMS &amp; COMPLIANCE</div>
+<h1>One quality system. Every department.</h1>
+<p>Raise incidents, create deviations, investigate, connect CAPA and change control, trend recurring signals, route human approvals and preserve a complete audit history.</p>
+</section>
+
+<section class="container">
+<div class="qms-actionbar">
+<a class="action-btn" href="support-command-center.html">⌘ Support Command Center</a>
+<a class="action-btn" href="future.html">✦ Future</a>
+<a class="action-btn" href="audit-access.html">◈ Front / Back Room</a>
+<a class="action-btn primary" href="incident.html#newIncident">＋ New Incident</a>
+<a class="action-btn primary" href="deviations.html?new=1#new">＋ Raise Deviation</a>
+<a class="action-btn" href="agent.html">✦ Ask NEO Agent</a>
+<a class="action-btn" href="trends.html">⌁ Trends</a>
+<a class="action-btn" href="audit-trail.html">◷ Audit Trail</a>
+</div>
+
+<div class="qms-metrics">
+<div class="qms-metric"><small>OPEN DEVIATIONS</small><strong id="openDeviationCount">0</strong><span>Current workspace</span></div>
+<div class="qms-metric"><small>MAJOR / CRITICAL</small><strong id="majorDeviationCount">0</strong><span>Needs escalation</span></div>
+<div class="qms-metric"><small>OPEN INCIDENTS</small><strong id="openIncidentCount">0</strong><span>Related activity</span></div>
+<div class="qms-metric"><small>UNSIGNED STEPS</small><strong id="unsignedCount">0</strong><span>Human action required</span></div>
+</div>
+</section>
+
+
+<section class="container section">
+<div class="workspace-card" id="qmsAbnormalityMonitor">
+<div class="card-head"><div><div class="eyebrow gradient">NEO ABNORMALITY MONITOR</div><h2>Detect → suggest deviation → human verification.</h2></div><span class="tag">ONE DIRECT SECTION</span></div>
+<p class="module-muted">NEO can review a signal from a connected application against the applicable SOP/context. When abnormal, it suggests a deviation; a human decides whether to create it.</p>
+<div class="abnormality-grid">
+<div><label>Source application<select id="abnormalitySource"><option>SAP</option><option>LIMS LAX</option><option>LABEX</option><option>LabSolutions</option><option>TIAMO</option><option>SPECTRUME</option><option>Chromeleon</option><option>Empower</option><option>Other</option></select></label>
+<label>Observation / signal<textarea id="abnormalityText" rows="5" placeholder="Enter the abnormal result, trend, exception or signal…"></textarea></label>
+<button class="btn btn-primary" id="runAbnormalityCheck" type="button">Analyze abnormality</button></div>
+<div id="abnormalityResult" class="abnormality-result"><div class="empty-state"><span>NEO</span><b>Waiting for an observation.</b><small>NEO will suggest OOS, OOT, OOE or Other when appropriate.</small></div></div>
+</div></div></section>
+<section class="container section">
+<div class="section-head">
+<div><div class="eyebrow">DEPARTMENT QMS</div><h2>Choose the working section.</h2></div>
+<p>Each department has its own workspace, NEO Agent and action history. Authorized cross-functional evidence can remain connected.</p>
+</div>
+<div class="department-grid">
+<a class="department-card" href="qa.html"><span>QA</span><h3>Quality Assurance</h3><p>Oversight, investigations, CAPA, change control, audit readiness.</p><b>Open QA →</b></a>
+<a class="department-card" href="qc.html"><span>QC</span><h3>Quality Control</h3><p>OOS, OOT, , analytical events, instruments and lab evidence.</p><b>Open QC →</b></a>
+<a class="department-card" href="manufacturing.html"><span>MANUFACTURING</span><h3>Manufacturing</h3><p>Process deviations, cleaning, batch records, investigations.</p><b>Open Manufacturing →</b></a>
+<a class="department-card" href="production.html"><span>PRODUCTION</span><h3>Production</h3><p>Production controls, records, deviations and process monitoring.</p><b>Open Production →</b></a>
+<a class="department-card" href="supply-chain.html"><span>SUPPLY CHAIN</span><h3>Supply Chain</h3><p>Materials, vendor activity, exceptions and operational records.</p><b>Open Supply Chain →</b></a>
+<a class="department-card" href="rd.html"><span>R&amp;D</span><h3>R&amp;D</h3><p>Research records, project evidence and technical workflows.</p><b>Open R&amp;D →</b></a>
+<a class="department-card" href="clinical.html"><span>CLINICAL</span><h3>Clinical Operations</h3><p>Clinical operations, controlled evidence and review.</p><b>Open Clinical →</b></a>
+<a class="department-card" href="regulatory.html"><span>REGULATORY</span><h3>Regulatory Affairs</h3><p>Regulatory records, submission evidence and commitments.</p><b>Open Regulatory →</b></a>
+<a class="department-card" href="pharmacovigilance.html"><span>PV</span><h3>Pharmacovigilance</h3><p>Safety workflow, case intelligence and review.</p><b>Open PV →</b></a>
+</div>
+</section>
+
+<section class="container section section-soft">
+<div class="section-head"><div><div class="eyebrow">INCIDENT / DEVIATION INTELLIGENCE</div><h2>All related activity in one view.</h2></div><p>NEO brings incidents, deviations, events, trends, human approvals and the audit trail together.</p></div>
+<div class="qms-panels">
+<div class="workspace-card">
+<div class="card-head"><div><div class="eyebrow">RECENT DEVIATIONS</div><h2>Raised records</h2></div><a class="btn btn-ghost" href="deviations.html">View all</a></div>
+<div id="qmsDeviationList" class="compact-list"></div><div class="eyebrow" style="margin-top:18px">DEPARTMENT ACTIVITY</div><div id="qmsDepartmentActivity" class="compact-list"></div>
+</div>
+<div class="workspace-card">
+<div class="card-head"><div><div class="eyebrow">RELATED ACTIVITY</div><h2>Live quality signals</h2></div><a class="btn btn-ghost" href="trends.html">Trends</a></div>
+<div class="signal-list">
+<div><b>Incident → Deviation</b><span>Convert a confirmed incident into a controlled deviation record.</span></div>
+<div><b> → Investigation</b><span>Raise and route it to the appropriate QC workflow.</span></div>
+<div><b>Trend → Action</b><span>Identify recurring events and open an investigation or CAPA.</span></div>
+<div><b>Human → Signature</b><span>Every controlled step can require login ID + password authorization.</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="container section">
+<div class="section-head"><div><div class="eyebrow">CONTROLLED WORKFLOW</div><h2>Every major change leaves a trail.</h2></div><p>NEO is designed to prevent silent changes. Each controlled step creates an action record, and signature gates can lock a step after approval.</p></div>
+<div class="signature-timeline">
+<div><span>01</span><b>Raise</b><small>Created by authenticated user</small></div>
+<div><span>02</span><b>Level 1 Investigation</b><small>Assigned investigator + findings</small></div>
+<div><span>03</span><b>Root Cause</b><small>Evidence + classification</small></div>
+<div><span>04</span><b>CAPA / Action</b><small>Action owner + due date</small></div>
+<div><span>05</span><b>Change Control</b><small>Controlled implementation</small></div>
+<div><span>06</span><b>Effectiveness</b><small>Check sustained control</small></div>
+<div><span>07</span><b>Final Signature</b><small>Login ID + password + lock</small></div>
+</div>
+</section>
+</main>
+
+<footer class="footer"><div class="container footer-bottom"><span>© 2026 NEO Private Limited</span><span>QMS &amp; Compliance</span></div></footer>
+
+<div class="appearance-panel" id="appearancePanel" hidden>
+  <div class="appearance-head">
+    <div><span class="eyebrow">APPEARANCE</span><h3>Choose your NEO look</h3></div>
+    <button type="button" class="appearance-close" id="appearanceClose">×</button>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">MODE</span>
+    <div class="appearance-options">
+      <button type="button" class="appearance-choice" data-mode="dark"><span class="choice-icon">◐</span><b>Dark</b><small>Deep workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="light"><span class="choice-icon">☀</span><b>Light</b><small>Bright workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="system"><span class="choice-icon">◑</span><b>System</b><small>Use device setting</small></button>
+    </div>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">ACCENT COLOUR</span>
+    <div class="colour-swatches">
+      <button type="button" class="colour-swatch" data-accent="aurora" title="Aurora"><i></i><b>Aurora</b></button>
+      <button type="button" class="colour-swatch" data-accent="ocean" title="Ocean"><i></i><b>Ocean</b></button>
+      <button type="button" class="colour-swatch" data-accent="violet" title="Violet"><i></i><b>Violet</b></button>
+      <button type="button" class="colour-swatch" data-accent="sunset" title="Sunset"><i></i><b>Sunset</b></button>
+      <button type="button" class="colour-swatch" data-accent="mint" title="Mint"><i></i><b>Mint</b></button>
+      <button type="button" class="colour-swatch" data-accent="rose" title="Rose"><i></i><b>Rose</b></button>
+    </div>
+  </div>
+  <div class="appearance-preview"><span id="appearanceStatus">Dark · Aurora</span><button type="button" class="btn btn-ghost" id="appearanceReset">Reset</button></div>
+</div>
+<button type="button" class="appearance-trigger" id="appearanceTrigger" aria-label="Appearance settings">◐ <span>Appearance</span></button>
+<script defer src="assets/appearance.js"></script></body></html>

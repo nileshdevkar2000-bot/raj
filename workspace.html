@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEO Workspace | Command Center</title>
+<link rel="icon" href="assets/neo-mark.svg">
+<link rel="stylesheet" href="assets/neo.css">
+<script defer src="assets/neo.js"></script><script defer src="assets/auth.js"></script>
+<script defer src="assets/timeline.js"></script></head>
+<body class="theme-aurora workspace-page">
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark"><span>N</span></span><span class="brand-text">NEO</span></a>
+<nav class="main-nav">
+<a href="platform.html">Platform</a><a href="solutions.html">Solutions</a><a class="active" href="workspace.html">Workspace</a><a href="company.html">Company</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a>
+</nav>
+<div class="header-actions"><a class="header-link" href="contact.html">Support</a><button class="btn btn-ghost" id="logoutBtn" type="button">Log out</button></div>
+<button class="mobile-toggle">Menu</button>
+</header>
+
+<main class="dashboard">
+<div class="dashboard-top container">
+<div>
+<div class="eyebrow gradient">AUTHORIZED NEO WORKSPACE</div><div class="session-banner"><span>Role: <b data-session-role>—</b></span><span>Department scope: <b data-session-department>—</b></span><span class="session-note">Only authorized sections are available.</span></div>
+<h1>Command Center</h1>
+<p>All working sections are visible here. Open a module to continue into its dedicated workspace.</p>
+</div>
+<div class="workspace-state"><span class="dot"></span><span id="userGreeting">Authorized user</span></div>
+</div>
+
+<section class="container">
+<div class="dashboard-grid">
+<a class="dash-card featured" href="qms.html"><span class="dash-icon">Q</span><div><span class="tag">CORE</span><h2>QMS &amp; Compliance</h2><p>Deviations, CAPA, change control, SOPs, recurring events and compliance intelligence.</p><b>Open QMS →</b></div></a>
+<a class="dash-card" href="audit.html"><span class="dash-icon">A</span><div><span class="tag">AUDIT</span><h2>Audit Command Center</h2><p>Front-room / back-room coordination, request analysis and verified evidence preparation.</p><b>Open Audit →</b></div></a>
+<a class="dash-card" data-department="QA" href="qa.html"><span class="dash-icon">QA</span><div><span class="tag">QUALITY</span><h2>Quality Assurance</h2><p>Oversight, document control, CAPA, change control and audit readiness.</p><b>Open QA →</b></div></a>
+<a class="dash-card" data-department="QC" href="qc.html"><span class="dash-icon">QC</span><div><span class="tag">LAB</span><h2>Quality Control</h2><p>Laboratory events, analytical evidence, instrument intelligence and review support.</p><b>Open QC →</b></div></a>
+<a class="dash-card" data-department="Manufacturing" href="manufacturing.html"><span class="dash-icon">M</span><div><span class="tag">OPERATIONS</span><h2>Manufacturing</h2><p>Process records, manufacturing deviations, SOPs and operational monitoring.</p><b>Open Manufacturing →</b></div></a>
+<a class="dash-card" data-department="Production" href="production.html"><span class="dash-icon">P</span><div><span class="tag">OPERATIONS</span><h2>Production</h2><p>Production workflows, records, controls and process intelligence.</p><b>Open Production →</b></div></a>
+<a class="dash-card" data-department="Supply Chain" href="supply-chain.html"><span class="dash-icon">S</span><div><span class="tag">SUPPLY</span><h2>Supply Chain</h2><p>Materials, vendors, exceptions, specifications and controlled follow-up.</p><b>Open Supply Chain →</b></div></a>
+<a class="dash-card" data-department="R&D" href="rd.html"><span class="dash-icon">R</span><div><span class="tag">RESEARCH</span><h2>R&amp;D</h2><p>Research knowledge, project records, reports and evidence-linked intelligence.</p><b>Open R&amp;D →</b></div></a>
+<a class="dash-card" data-department="Clinical Trial" href="clinical.html"><span class="dash-icon">C</span><div><span class="tag">CLINICAL</span><h2>Clinical Operations</h2><p>Clinical workflow intelligence and controlled knowledge support.</p><b>Open Clinical →</b></div></a>
+<a class="dash-card" data-department="Regulatory Affairs" href="regulatory.html"><span class="dash-icon">RA</span><div><span class="tag">REGULATORY</span><h2>Regulatory Affairs</h2><p>Regulatory intelligence, submission support and evidence organization.</p><b>Open Regulatory →</b></div></a>
+<a class="dash-card" data-department="Pharmacovigilance" href="pharmacovigilance.html"><span class="dash-icon">PV</span><div><span class="tag">SAFETY</span><h2>Pharmacovigilance</h2><p>Safety workflow support, case intelligence and controlled evidence review.</p><b>Open PV →</b></div></a>
+<a class="dash-card" href="agents.html"><span class="dash-icon">AI</span><div><span class="tag">INTELLIGENCE</span><h2>AI Agents</h2><p>Specialized agents for QMS, audit, documents, monitoring and operations.</p><b>Open Agents →</b></div></a>
+<a class="dash-card shared-card" href="support-command-center.html"><span class="dash-icon">SC</span><div><span class="tag">SUPPORT</span><h2>Support Command Center</h2><p>Applications, history, root cause, finalization and support tools.</p><b>Open Support →</b></div></a><a class="dash-card shared-card" href="future.html"><span class="dash-icon">FT</span><div><span class="tag">FUTURE</span><h2>Future Workspace</h2><p>Upcoming capabilities inside your authorized department.</p><b>Open Future →</b></div></a><a class="dash-card shared-card" href="agent.html"><span class="dash-icon">AI</span><div><span class="tag">INTELLIGENCE</span><h2>NEO Agent</h2><p>Talk to the evidence-aware NEO interface across QMS, audit, SOPs, CAPA and improvement workflows.</p><b>Open NEO Agent →</b></div></a>
+<a class="dash-card shared-card" href="deviations.html"><span class="dash-icon">DV</span><div><span class="tag">QMS</span><h2>Deviation Management</h2><p>Raise, open, investigate, sign and lock deviations with complete history.</p><b>Open deviations →</b></div></a><a class="dash-card shared-card" href="audit-trail.html"><span class="dash-icon">AT</span><div><span class="tag">TRACEABILITY</span><h2>Audit Trail</h2><p>See every important action, change and signature across NEO.</p><b>Open audit trail →</b></div></a><a class="dash-card" data-department="Clinical Trial" href="clinical.html"><span class="dash-icon">CT</span><div><span class="tag">CLINICAL</span><h2>Clinical Trial</h2><p>Trial operations, study documentation, evidence and controlled workflow support.</p><b>Open Clinical Trial →</b></div></a>
+<a class="dash-card" data-department="Complaint Handling" href="complaints.html"><span class="dash-icon">CH</span><div><span class="tag">QUALITY</span><h2>Complaint Handling</h2><p>Complaint intake, triage, investigation, trend monitoring and closure.</p><b>Open Complaint Handling →</b></div></a>
+<a class="dash-card" data-department="Opex" href="opex.html"><span class="dash-icon">OP</span><div><span class="tag">OPERATIONS</span><h2>Opex</h2><p>Operational excellence, productivity, projects, actions and improvement workflows.</p><b>Open Opex →</b></div></a>
+<a class="dash-card admin-only" href="careers-analytics.html"><span class="dash-icon">HR</span><div><span class="tag">ADMIN</span><h2>Workforce &amp; Careers Analytics</h2><p>Country, city, role, full-time/part-time and experience filters.</p><b>Open workforce analytics →</b></div></a><a class="dash-card" href="repositories.html"><span class="dash-icon">DB</span><div><span class="tag">CONNECTORS</span><h2>Repositories</h2><p>SAP, LIMS LAX, LabSolutions, TIAMO and controlled document sources.</p><b>Open repositories →</b></div></a>
+<a class="dash-card" href="trends.html"><span class="dash-icon">↗</span><div><span class="tag">INTELLIGENCE</span><h2>Trend Intelligence</h2><p>Trending events, recurring signals and department-level patterns.</p><b>Open trends →</b></div></a>
+<a class="dash-card" href="documents.html"><span class="dash-icon">D</span><div><span class="tag">KNOWLEDGE</span><h2>Documents &amp; Evidence</h2><p>Controlled documents, source references, evidence packs and retrieval.</p><b>Open Documents →</b></div></a>
+<a class="dash-card" href="approvals.html"><span class="dash-icon">✓</span><div><span class="tag">CONTROL</span><h2>Human Approvals</h2><p>Review, digital authorization, controlled release and approval history.</p><b>Open Approvals →</b></div></a>
+</div>
+</section>
+
+<section class="container section dashboard-lower">
+<div class="workspace-card" id="evidence">
+<div class="card-head"><div><div class="eyebrow">RECENT ACTIVITY</div><h2>What is happening across NEO</h2></div><span class="tag">AUTHORIZED VIEW</span></div>
+<div class="activity-grid">
+<div><b>DEV-24017</b><span>Cleaning process deviation</span><small>Manufacturing · human review</small></div>
+<div><b>AUD-104</b><span>Sampling procedure request</span><small>Audit Command Center · SME review</small></div>
+<div><b>CAPA-184</b><span>Effectiveness review</span><small>QMS · linked to recurring events</small></div>
+<div><b>Continuous Improvement-018</b><span>Document retrieval improvement</span><small>Continuous improvement · open</small></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer"><div class="container footer-bottom"><span>© 2026 NEO</span><span>Authenticated workspace</span></div></footer>
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+ try{
+  const s=JSON.parse(localStorage.getItem("neo-session")||"null");if(!s)return;
+  const map={"System Administrator":"ALL","QA":"QA","QC":"QC","Manufacturing":"Manufacturing","Production":"Production","Supply Chain":"Supply Chain","R&D":"R&D","Clinical Trial":"Clinical Trial","Regulatory Affairs":"Regulatory Affairs","Pharmacovigilance":"Pharmacovigilance","Complaint Handling":"Complaint Handling","Opex":"Opex","IT Service Desk":"IT","Auditor":"AUDIT"};
+  const dept=map[s.role]||s.role;
+  document.querySelectorAll("[data-department]").forEach(card=>{if(s.role!=="System Administrator"&&card.dataset.department!==dept)card.remove()});
+  if(s.role!=="System Administrator"){
+   document.querySelectorAll(".admin-only").forEach(card=>card.remove());
+   document.querySelectorAll(".dashboard-grid .dash-card:not([data-department]):not(.shared-card)").forEach(card=>card.remove());
+  }
+  const title=document.querySelector(".dashboard-top h1"),p=document.querySelector(".dashboard-top p");
+  if(s.role!=="System Administrator"&&title){title.textContent=`${dept} Command Center`;p.textContent=`${dept} access only. Shared QMS, Audit, Audit Trail and NEO Agent remain available.`}
+ }catch(e){}
+});
+</script>
+<div class="appearance-panel" id="appearancePanel" hidden>
+  <div class="appearance-head">
+    <div><span class="eyebrow">APPEARANCE</span><h3>Choose your NEO look</h3></div>
+    <button type="button" class="appearance-close" id="appearanceClose">×</button>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">MODE</span>
+    <div class="appearance-options">
+      <button type="button" class="appearance-choice" data-mode="dark"><span class="choice-icon">◐</span><b>Dark</b><small>Deep workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="light"><span class="choice-icon">☀</span><b>Light</b><small>Bright workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="system"><span class="choice-icon">◑</span><b>System</b><small>Use device setting</small></button>
+    </div>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">ACCENT COLOUR</span>
+    <div class="colour-swatches">
+      <button type="button" class="colour-swatch" data-accent="aurora" title="Aurora"><i></i><b>Aurora</b></button>
+      <button type="button" class="colour-swatch" data-accent="ocean" title="Ocean"><i></i><b>Ocean</b></button>
+      <button type="button" class="colour-swatch" data-accent="violet" title="Violet"><i></i><b>Violet</b></button>
+      <button type="button" class="colour-swatch" data-accent="sunset" title="Sunset"><i></i><b>Sunset</b></button>
+      <button type="button" class="colour-swatch" data-accent="mint" title="Mint"><i></i><b>Mint</b></button>
+      <button type="button" class="colour-swatch" data-accent="rose" title="Rose"><i></i><b>Rose</b></button>
+    </div>
+  </div>
+  <div class="appearance-preview"><span id="appearanceStatus">Dark · Aurora</span><button type="button" class="btn btn-ghost" id="appearanceReset">Reset</button></div>
+</div>
+<button type="button" class="appearance-trigger" id="appearanceTrigger" aria-label="Appearance settings">◐ <span>Appearance</span></button>
+<script defer src="assets/appearance.js"></script></body></html>

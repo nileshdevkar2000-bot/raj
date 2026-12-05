@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Event Report Finalization | NEO</title><link rel="icon" href="assets/neo-mark.svg"><link rel="stylesheet" href="assets/neo.css"><script defer src="assets/auth.js"></script><script defer src="assets/scope.js"></script><script defer src="assets/finalization.js"></script><script defer src="assets/timeline.js"></script></head>
+<body class="theme-aurora workspace-page"><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark"><span>N</span></span><span class="brand-text">NEO</span></a><nav class="main-nav"><a href="workspace.html">Command Center</a><a href="qms.html">QMS</a><a class="active" href="finalization.html">Finalization</a><a href="audit-trail.html">Audit Trail</a><a href="agent.html">NEO Agent</a></nav><div class="header-actions"><a class="header-link" href="support-command-center.html">Support</a><button class="btn btn-ghost" id="logoutBtn">Log out</button></div></header>
+<main class="module-page"><div class="container module-top"><a class="back-link" href="support-command-center.html">← Support Command Center</a><div class="eyebrow gradient">EVENT REPORT FINALIZATION</div><h1>Finalize only after the evidence check.</h1><p>Check application sources, incident/deviation history, root cause, audit trail and human review before final signature.</p></div>
+<section class="container"><div class="workspace-card"><div class="auth-two"><label>Record<select id="finalRecord"></select></label><label>Status<select id="finalStatus"><option>Draft</option><option>Under Review</option><option>Ready for Signature</option></select></label></div></div>
+<div class="final-check-grid">
+<div class="workspace-card"><div class="eyebrow">SOURCE SYSTEM CHECK</div><h2>Required applications</h2><div id="sourceChecks" class="source-checks"></div></div>
+<div class="workspace-card"><div class="eyebrow">FINAL REVIEW</div><h2>Required checks</h2><label class="check"><input class="final-check" type="checkbox"> Incident / deviation history checked</label><label class="check"><input class="final-check" type="checkbox"> Audit trail reviewed</label><label class="check"><input class="final-check" type="checkbox"> Root-cause review completed</label><label class="check"><input class="final-check" type="checkbox"> CAPA / action status checked</label><label class="check"><input class="final-check" type="checkbox"> Application evidence checked</label><button class="btn btn-primary full" id="prepareSignature">Prepare final signature</button><div id="finalMessage" class="small-message"></div></div>
+</div></section></main><footer class="footer"><div class="container footer-bottom"><span>© 2026 NEO Private Limited</span><span>Event finalization</span></div></footer>
+<div class="appearance-panel" id="appearancePanel" hidden>
+  <div class="appearance-head">
+    <div><span class="eyebrow">APPEARANCE</span><h3>Choose your NEO look</h3></div>
+    <button type="button" class="appearance-close" id="appearanceClose">×</button>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">MODE</span>
+    <div class="appearance-options">
+      <button type="button" class="appearance-choice" data-mode="dark"><span class="choice-icon">◐</span><b>Dark</b><small>Deep workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="light"><span class="choice-icon">☀</span><b>Light</b><small>Bright workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="system"><span class="choice-icon">◑</span><b>System</b><small>Use device setting</small></button>
+    </div>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">ACCENT COLOUR</span>
+    <div class="colour-swatches">
+      <button type="button" class="colour-swatch" data-accent="aurora" title="Aurora"><i></i><b>Aurora</b></button>
+      <button type="button" class="colour-swatch" data-accent="ocean" title="Ocean"><i></i><b>Ocean</b></button>
+      <button type="button" class="colour-swatch" data-accent="violet" title="Violet"><i></i><b>Violet</b></button>
+      <button type="button" class="colour-swatch" data-accent="sunset" title="Sunset"><i></i><b>Sunset</b></button>
+      <button type="button" class="colour-swatch" data-accent="mint" title="Mint"><i></i><b>Mint</b></button>
+      <button type="button" class="colour-swatch" data-accent="rose" title="Rose"><i></i><b>Rose</b></button>
+    </div>
+  </div>
+  <div class="appearance-preview"><span id="appearanceStatus">Dark · Aurora</span><button type="button" class="btn btn-ghost" id="appearanceReset">Reset</button></div>
+</div>
+<button type="button" class="appearance-trigger" id="appearanceTrigger" aria-label="Appearance settings">◐ <span>Appearance</span></button>
+<script defer src="assets/appearance.js"></script></body></html>

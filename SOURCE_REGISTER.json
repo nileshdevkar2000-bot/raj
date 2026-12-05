@@ -1,0 +1,17 @@
+{
+  "catalog_version": "1.0",
+  "created": "2026-12-01",
+  "sources": [
+    {"id":"ICH_E6R3_EMA","domain":"clinical_gcp","url":"https://www.ema.europa.eu/en/scientific-guidelines/ich-e6-good-clinical-practice","owner":"EMA/ICH","access":"public","use":"reference/index after version and terms review","notes":"Principles and Annex 1 effective 2025-07-23; Annex 2 legal effective date 2027-01-15 per EMA listing."},
+    {"id":"CTG_API","domain":"clinical_trials","url":"https://clinicaltrials.gov/data-api","owner":"U.S. National Library of Medicine","access":"public","use":"trial registry metadata; follow site terms","notes":"Not participant-level patient data."},
+    {"id":"EMA_CTIS","domain":"clinical_trials","url":"https://www.ema.europa.eu/en/human-regulatory-overview/research-development/clinical-trials-human-medicines/clinical-trials-information-system-ctis","owner":"EMA / EU Member States","access":"public portal with exemptions","use":"public trial metadata","notes":"Personal data and commercially confidential information may be withheld."},
+    {"id":"OPENFDA","domain":"drug_safety_regulatory","url":"https://open.fda.gov/apis/","owner":"U.S. FDA","access":"public API","use":"public surveillance and product reference; not clinical decision use","notes":"FDA warns data may not be validated for clinical or production use."},
+    {"id":"FDA_DATA_STANDARDS","domain":"regulatory_submissions","url":"https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-standards-catalog","owner":"U.S. FDA","access":"public","use":"submission data standards reference","notes":"Pin catalogue date/version."},
+    {"id":"NIH_GENOMIC_REPOSITORIES","domain":"preclinical_genomics_research","url":"https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/accessing-data/genomic-data","owner":"NIH","access":"mixed open and controlled","use":"research datasets per dataset-specific terms","notes":"dbGaP individual-level data requires approved access and DUC."},
+    {"id":"NIH_DUC","domain":"data_governance","url":"https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/accessing-data/certification-agreement","owner":"NIH","access":"public agreement information","use":"controlled-access governance","notes":"Follow dataset-specific limitations."},
+    {"id":"EU_GMP","domain":"gmp_quality","url":"https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en","owner":"European Commission","access":"public","use":"GMP reference library after version check","notes":"Verify effective date and applicability."},
+    {"id":"CDSCO","domain":"india_regulatory","url":"https://cdsco.gov.in/","owner":"CDSCO","access":"public portal","use":"Indian regulatory source discovery","notes":"Retain original notice and publication date."},
+    {"id":"WHO_PUBLICATIONS","domain":"global_guidance","url":"https://www.who.int/publications","owner":"WHO","access":"varies by publication","use":"public-health and GMP references subject to copyright/terms","notes":"Check reuse rights for every publication."},
+    {"id":"PUBMED_EUTILS","domain":"research_literature","url":"https://www.ncbi.nlm.nih.gov/books/NBK25501/","owner":"NCBI/NLM","access":"public API","use":"bibliographic metadata and abstracts; full-text rights vary","notes":"Do not assume all full text is reusable for training."}
+  ]
+}

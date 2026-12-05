@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Support Command Center | NEO</title><link rel="icon" href="assets/neo-mark.svg"><link rel="stylesheet" href="assets/neo.css"><script defer src="assets/auth.js"></script><script defer src="assets/scope.js"></script><script defer src="assets/timeline.js"></script></head>
+<body class="theme-aurora workspace-page">
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark"><span>N</span></span><span class="brand-text">NEO</span></a><nav class="main-nav"><a href="workspace.html">Command Center</a><a class="active" href="support-command-center.html">Support</a><a href="agent.html">NEO Agent</a><a href="audit-trail.html">Audit Trail</a><a href="audit.html">Audit</a></nav><div class="header-actions"><a class="header-link" href="qms.html">QMS</a><button class="btn btn-ghost" id="logoutBtn">Log out</button></div></header>
+<main class="module-page">
+<section class="container module-top"><a class="back-link" href="workspace.html">← Command Center</a><div class="eyebrow gradient">SUPPORT COMMAND CENTER</div><h1>All evidence sources in one launchpad.</h1><p>Open your authorized application sources, check incident history, inspect the audit trail, analyze root cause and prepare event-report finalization.</p><div class="session-banner"><span>Role: <b data-session-role>—</b></span><span>Department: <b data-session-department>—</b></span><span class="session-note">Department-scoped</span></div></section>
+<section class="container"><div class="support-actionbar"><a class="action-btn primary" href="finalization.html">▣ Finalize Event Report</a><a class="action-btn" href="incident.html">Incident History</a><a class="action-btn" href="audit-trail.html">Audit Trail</a><a class="action-btn" href="root-cause.html">Root Cause</a><a class="action-btn" href="it-tickets.html">IT Tickets</a><a class="action-btn" href="future.html">Future</a></div></section>
+<section class="container section"><div class="section-head"><div><div class="eyebrow">CONNECTED APPLICATIONS</div><h2>Open the source systems.</h2></div><p>Each source has a direct gateway. Internal URLs can be configured for the customer's environment.</p></div>
+<div class="app-grid">
+<a class="app-card" href="application-gateway.html?app=SAP"><span class="app-badge">SAP</span><div><b>SAP</b><p>ERP / operations / materials</p></div><span>Open →</span></a>
+<a class="app-card" href="application-gateway.html?app=LIMS%20LAX"><span class="app-badge">LAX</span><div><b>LIMS LAX</b><p>Laboratory information</p></div><span>Open →</span></a>
+<a class="app-card" href="application-gateway.html?app=LABEX"><span class="app-badge">LX</span><div><b>LABEX</b><p>Laboratory source</p></div><span>Open →</span></a>
+<a class="app-card" href="application-gateway.html?app=LabSolutions"><span class="app-badge">LS</span><div><b>LabSolutions</b><p>Instrument / analytical data</p></div><span>Open →</span></a>
+<a class="app-card" href="application-gateway.html?app=TIAMO"><span class="app-badge">T</span><div><b>TIAMO</b><p>Quality / operational source</p></div><span>Open →</span></a>
+<a class="app-card" href="application-gateway.html?app=SPECTRUME"><span class="app-badge">SP</span><div><b>SPECTRUME</b><p>Analytical source</p></div><span>Open →</span></a>
+<a class="app-card" href="application-gateway.html?app=Chromeleon"><span class="app-badge">CH</span><div><b>Chromeleon</b><p>Chromatography data</p></div><span>Open →</span></a>
+<a class="app-card" href="application-gateway.html?app=Empower"><span class="app-badge">EM</span><div><b>Empower</b><p>Chromatography data</p></div><span>Open →</span></a>
+<a class="app-card" href="application-gateway.html?app=DATA%20FORM%20APPLICATION"><span class="app-badge">DF</span><div><b>DATA FORM APPLICATION</b><p>Event data / controlled form source</p></div><span>Open →</span></a>
+<a class="app-card" href="application-gateway.html?app=Other%20Application"><span class="app-badge">+</span><div><b>Other Application</b><p>Customer-specific system</p></div><span>Configure →</span></a>
+</div></section>
+<section class="container section section-soft"><div class="section-head"><div><div class="eyebrow">EVENT REPORT SUPPORT</div><h2>Check before finalization.</h2></div><p>Use source systems, history and review controls before the final signature.</p></div>
+<div class="finalization-grid">
+<a href="incident.html" class="support-card"><span>01</span><b>Incident History</b><p>Check previous events and linked records.</p></a>
+<a href="audit-trail.html" class="support-card"><span>02</span><b>Audit Trail</b><p>See who changed what, when and under which role.</p></a>
+<a href="root-cause.html" class="support-card"><span>03</span><b>Root Cause</b><p>Compare evidence and identify likely causal categories.</p></a>
+<a href="finalization.html" class="support-card"><span>04</span><b>Finalization Data Check</b><p>Confirm required application sources before signature.</p></a>
+</div></section>
+</main><footer class="footer"><div class="container footer-bottom"><span>© 2026 NEO Private Limited</span><span>Support Command Center</span></div></footer>
+
+<div class="appearance-panel" id="appearancePanel" hidden>
+  <div class="appearance-head">
+    <div><span class="eyebrow">APPEARANCE</span><h3>Choose your NEO look</h3></div>
+    <button type="button" class="appearance-close" id="appearanceClose">×</button>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">MODE</span>
+    <div class="appearance-options">
+      <button type="button" class="appearance-choice" data-mode="dark"><span class="choice-icon">◐</span><b>Dark</b><small>Deep workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="light"><span class="choice-icon">☀</span><b>Light</b><small>Bright workspace</small></button>
+      <button type="button" class="appearance-choice" data-mode="system"><span class="choice-icon">◑</span><b>System</b><small>Use device setting</small></button>
+    </div>
+  </div>
+  <div class="appearance-section">
+    <span class="appearance-label">ACCENT COLOUR</span>
+    <div class="colour-swatches">
+      <button type="button" class="colour-swatch" data-accent="aurora" title="Aurora"><i></i><b>Aurora</b></button>
+      <button type="button" class="colour-swatch" data-accent="ocean" title="Ocean"><i></i><b>Ocean</b></button>
+      <button type="button" class="colour-swatch" data-accent="violet" title="Violet"><i></i><b>Violet</b></button>
+      <button type="button" class="colour-swatch" data-accent="sunset" title="Sunset"><i></i><b>Sunset</b></button>
+      <button type="button" class="colour-swatch" data-accent="mint" title="Mint"><i></i><b>Mint</b></button>
+      <button type="button" class="colour-swatch" data-accent="rose" title="Rose"><i></i><b>Rose</b></button>
+    </div>
+  </div>
+  <div class="appearance-preview"><span id="appearanceStatus">Dark · Aurora</span><button type="button" class="btn btn-ghost" id="appearanceReset">Reset</button></div>
+</div>
+<button type="button" class="appearance-trigger" id="appearanceTrigger" aria-label="Appearance settings">◐ <span>Appearance</span></button>
+<script defer src="assets/appearance.js"></script></body></html>
